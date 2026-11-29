@@ -1,0 +1,1 @@
+"""C-SCAN generation application."""

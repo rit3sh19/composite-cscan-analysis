@@ -1,0 +1,19 @@
+{
+  "grid_width": 55,
+  "grid_height": 100,
+  "coordinate_units": "mm",
+  "default_seed": 42,
+  "available_models": [
+    "learned",
+    "hqgan",
+    "baseline"
+  ],
+  "active_model": "learned",
+  "hqgan_status": "checkpoint_architecture_not_available",
+  "learned_model": {
+    "name": "dataset_pattern_conditioned_generator",
+    "channels": ["dB", "mV"],
+    "output_csv": "generated_inspection.csv",
+    "output_images": ["predicted_dB.png", "predicted_mV.png"]
+  }
+}

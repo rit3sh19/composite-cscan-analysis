@@ -1,0 +1,46 @@
+{
+  "contract_version": "1.0",
+  "scope": "paired native-grid preprocessing for retained ultrasonic CSV assets",
+  "rules": {
+    "pairing": {
+      "require_both_channels": true,
+      "require_same_plate_id": true,
+      "require_same_native_shape": true,
+      "allow_missing_surface_image": true,
+      "allow_missing_ply": true,
+      "allow_missing_material_label": true,
+      "allow_missing_damage_label": true
+    },
+    "normalization": {
+      "plate_id_strategy": "strip kHz tokens, mm suffixes, punctuation, and whitespace; uppercase letters and digits only",
+      "preserve_native_shape": true,
+      "do_not_resize_grids": true,
+      "do_not_infer_unverified_labels": true,
+      "unknown_labels_allowed": true
+    },
+    "csv_validation": {
+      "require_numeric_matrix": true,
+      "require_all_values_finite": true,
+      "require_consistent_row_width": true,
+      "reject_empty_files": true,
+      "reject_header_only_files": true,
+      "skip_coordinate_header_rows_only_if_they_are_non_numeric": true
+    },
+    "shape_policy": {
+      "allowed_shapes": [
+        [100, 100],
+        [100, 55],
+        [105, 55],
+        [200, 129]
+      ],
+      "require_shape_in_allowed_set_for_training_set": true,
+      "other_shapes_allowed_only_for_experimental_holdout": false
+    },
+    "metadata_policy": {
+      "material_type": "unknown unless explicitly present in source naming and verified",
+      "thickness_mm": "unknown unless explicitly present in filename or metadata",
+      "damage_area": "unknown unless explicitly present in source naming and verified",
+      "damage_location": "unknown unless explicitly present in source naming and verified"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+.DS_Store
+.vercel
+
+# Local datasets, generated inspections, and development dependencies
+data/
+DRAIT PLY DATA/
+outputs/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Keep only the explicitly selected exploratory checkpoint deployable
+models/*
+!models/checkpoints/
+models/checkpoints/*
+!models/checkpoints/composite_cv5_final/
+models/checkpoints/composite_cv5_final/*
+!models/checkpoints/composite_cv5_final/fold_0/
+models/checkpoints/composite_cv5_final/fold_0/*
+!models/checkpoints/composite_cv5_final/fold_0/best.pt

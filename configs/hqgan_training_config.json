@@ -1,0 +1,22 @@
+{
+  "contract_version": "phase4-hqgan-compatibility-v1",
+  "dataset_manifest": "outputs/stage_run/preprocessing_manifest.json",
+  "preprocessing_config": "configs/preprocessing_contract.json",
+  "material_mapping": "models/material_mapping.json",
+  "condition_dim": 16,
+  "latent_dim": 32,
+  "channels": 2,
+  "grid_height": 10,
+  "grid_width": 10,
+  "hidden_dim": 64,
+  "batch_size": 2,
+  "epochs": 1,
+  "val_fraction": 0.2,
+  "learning_rate": 1e-4,
+  "device": "cpu",
+  "random_seed": 42,
+  "thickness_range": [0.0, 10.0],
+  "damage_area_scale": 100.0,
+  "output_dir": "models/hqgan_phase4",
+  "notes": "This is a compatibility scaffold only; the original HQGAN architecture and weights are not present in the retained repository."
+}

@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+torch
+torchvision
+numpy
+pandas
+opencv-python
+matplotlib
+Pillow
+reportlab>=4.2,<5
